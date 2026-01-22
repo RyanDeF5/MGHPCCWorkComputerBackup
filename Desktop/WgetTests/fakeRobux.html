@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="tl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Get free Robux in 2025! The best and safest Robux generator. Instantly claim your free Robux for Roblox. No human verification required. Works on mobile and PC. Updated for 2025.">
+    <meta name="keywords" content="free Robux, Robux generator, free Robux 2025, Roblox Robux, Robux codes, Robux giveaway, get Robux free, Robux no human verification, Robux hack, Robux Android, Robux iOS, Robux for Roblox, Robux online, Robux gift card codes, Robux promo codes, Robux legit, Robux instant, Robux safe, Robux working, Robux unlimited, Robux 10000, Robux 50000, Robux 25000, Robux 2025, Roblox free Robux, Robux generator 2025, Robux claim, Robux rewards, Robux mobile, Robux PC, Robux fast, Robux easy, Robux legit generator, Robux without survey, Robux no download">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://librengrobux.com/">
+    <meta property="og:title" content="Free Robux Generator 2025 - Instantly Get Free Robux for Roblox!" />
+    <meta property="og:description" content="Claim your free Robux now! The best and safest Robux generator for Roblox. No human verification. Works on all devices. Updated for 2025." />
+    <meta property="og:image" content="https://librengrobux.com/LOGO.png" />
+    <meta property="og:url" content="https://librengrobux.com/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Free Robux Generator 2025 - Instantly Get Free Robux for Roblox!" />
+    <meta name="twitter:description" content="Claim your free Robux now! The best and safest Robux generator for Roblox. No human verification. Works on all devices. Updated for 2025." />
+    <meta name="twitter:image" content="https://librengrobux.com/LOGO.png" />
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="devices.min.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <title>Free Robux Generator 2025 - Instantly Get Free Robux for Roblox!</title>
+</head>
+
+<body>
+    <div id="overlay"></div>
+    <div id="popup">
+        <p id="popupMessage"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+
+    <div class="container">
+        <img src="LOGO.png" alt="Robux Generator Logo" class="logo-animated" style="max-width: 100%; margin-bottom: 20px;">
+        <h1>Free Robux Generator 2025</h1>
+        <h2>Sundin ang mga Hakbang:</h2>
+        <hr>
+
+        <!-- Step 1: Enter Username -->
+        <div id="step1" class="step-fade" aria-live="polite">
+            <h3>Hakbang 1: Ipasok ang iyong Roblox username</h3>
+            <input type="text" id="username" placeholder="Username" aria-label="Roblox Username">
+            <button onclick="validateStep1()">Magpatuloy</button>
+        </div>
+
+        <!-- Step 2: Select Robux Amount -->
+        <div id="step2" class="step-fade" style="display: none;" aria-live="polite">
+            <h3>Hakbang 2: Piliin ang halaga ng Robux</h3>
+            <select id="robuxAmount" aria-label="Piliin ang halaga ng Robux">
+                <option value="">Pumili...</option>
+                <option value="10000">10,000 Robux</option>
+                <option value="25000">25,000 Robux</option>
+                <option value="50000">50,000 Robux</option>
+            </select>
+            <button onclick="validateStep2()">Magpatuloy</button>
+        </div>
+
+        <!-- Step 3: Process Animation with Coin Counting -->
+        <div id="step3" class="step-fade" style="display: none;" aria-live="polite">
+            <h3>Hakbang 3: Pinoproseso ang iyong kahilingan...</h3>
+            <img src="coin.png" alt="Counting Coins" style="width: 50px; margin: 10px 0;" id="coinAnimation">
+            <div class="progress-bar"></div>
+            <p id="countDisplay">0 Robux idinagdag</p>
+            <button style="display: none;" id="step3Button" onclick="goToStep(4)">Susunod</button>
+        </div>
+
+        <!-- Step 4: Human Verification -->
+        <div id="step4" class="step-fade" style="display: none;" aria-live="polite">
+            <h3>Hakbang 4: Kumpirmahin na ikaw ay tao</h3>
+            <p>Mag-click sa ibaba upang makumpleto ang beripikasyon at makuha ang iyong Robux.</p>
+            <button onclick="window.location.href='verify/?f7e8cae'">Beripikahin</button>
+        </div>
+
+        <footer>
+            &copy; 2025 LIBRENGROBUX.COM Lahat ng karapatan ay nakalaan.
+        </footer>
+    </div>
+
+    <script src="jquery-3.4.1.min.js"></script>
+    <script src="popper.min.js"></script>
+    <script src="bootstrap.min.js"></script>
+    <script src="countUp.js"></script>
+    <script>
+        function validateStep1() {
+            const username = document.getElementById('username').value.trim();
+            if (!username) {
+                showPopup("Error: Pakilagay ang iyong username.");
+                return;
+            }
+            goToStep(2);
+        }
+
+        function validateStep2() {
+            const robuxAmount = document.getElementById('robuxAmount').value.trim();
+            if (!robuxAmount) {
+                showPopup("Error: Pakipili ang halaga ng Robux.");
+                return;
+            }
+            goToStep(3);
+        }
+
+        function showPopup(message) {
+            document.getElementById('popupMessage').innerText = message;
+            document.getElementById('overlay').style.display = 'block';
+            document.getElementById('popup').style.display = 'block';
+        }
+
+        function closePopup() {
+            document.getElementById('overlay').style.display = 'none';
+            document.getElementById('popup').style.display = 'none';
+        }
+
+        function goToStep(step) {
+            document.querySelectorAll('.container > div').forEach(div => {
+                if (div.id && div.id.startsWith('step')) {
+                    div.style.display = 'none';
+                    div.classList.remove('step-fade');
+                }
+            });
+            const stepDiv = document.getElementById(`step${step}`);
+            if (stepDiv) {
+                stepDiv.style.display = 'block';
+                // Re-trigger animation
+                void stepDiv.offsetWidth;
+                stepDiv.classList.add('step-fade');
+            }
+
+            if (step === 3) {
+                const robuxAmount = parseInt(document.getElementById('robuxAmount').value, 10);
+                const countUp = new CountUp('countDisplay', 0, robuxAmount, 0, 2, {
+                    suffix: ' Robux idinagdag',
+                    useEasing: true,
+                });
+
+                if (!countUp.error) {
+                    countUp.start(() => {
+                        document.getElementById('step3Button').style.display = 'block';
+                    });
+                } else {
+                    console.error('CountUp error:', countUp.error);
+                    showPopup("Error: May problema sa pagproseso ng Robux.");
+                }
+                // Ensure coin animation is always active
+                const coin = document.getElementById('coinAnimation');
+                if (coin) {
+                    coin.classList.remove('coin-animate-reset');
+                    void coin.offsetWidth;
+                    coin.classList.add('coin-animate-reset');
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>

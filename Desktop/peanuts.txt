@@ -1,0 +1,8 @@
+banana.txt
+error.log
+fsdf
+hp-tco-certified.desktop
+myoutput.txt
+peanuts.txt
+rm
+somefile.txt

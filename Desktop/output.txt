@@ -1,0 +1,17 @@
+total 52
+drwxr-xr-x  2 ryandef5 ryandef5 4096 Mar  6 08:26 .
+drwxr-x--- 16 ryandef5 ryandef5 4096 Mar  4 16:49 ..
+-rw-rw-r--  1 ryandef5 ryandef5    9 Mar  4 16:37 ages.txt
+-rw-rw-r--  1 ryandef5 ryandef5   12 Mar  4 15:41 banana.txt
+-rw-rw-r--  1 ryandef5 ryandef5   26 Mar  4 16:38 combined.txt
+-rw-rw-r--  1 ryandef5 ryandef5   67 Mar  4 15:48 error.log
+-rw-rw-r--  1 ryandef5 ryandef5  121 Mar  6 08:26 error.txt
+-rw-r--r--  1 ryandef5 ryandef5    0 Mar  4 14:35 fsdf
+-rwxrwxr-x  1 ryandef5 ryandef5  127 Mar  4 10:27 hp-tco-certified.desktop
+-rw-rw-r--  1 ryandef5 ryandef5 2310 Mar  4 15:31 myoutput.txt
+-rw-rw-r--  1 ryandef5 ryandef5   17 Mar  4 16:37 names.txt
+-rw-rw-r--  1 ryandef5 ryandef5    0 Mar  6 08:26 output.txt
+-rw-rw-r--  1 ryandef5 ryandef5   92 Mar  4 15:58 peanuts.txt
+-rw-rw-r--  1 ryandef5 ryandef5   11 Mar  4 15:32 rm
+-rw-rw-r--  1 ryandef5 ryandef5   46 Mar  4 16:02 sample.txt
+-rw-rw-r--  1 ryandef5 ryandef5    0 Mar  4 15:32 somefile.txt

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Free Fortnite V-Bucks Generator | Safe & Fast</title>
+    <meta name="description" content="Use our free Fortnite V-Bucks generator. Fast, secure, and mobile-friendly. Works on all devices.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Fortnite V-Bucks Generator">
+    <meta property="og:description" content="Generate free Fortnite V-Bucks easily and securely.">
+    <meta property="og:image" content="/public/assets/fortnite-v-bucks.avif">
+
+    <link rel="preload" href="/public/css/1524.min.css" as="style">
+    <link rel="stylesheet" href="/public/css/1524.min.css">
+
+    <link rel="stylesheet" href="/public/css/9845.css">
+    <link rel="stylesheet" href="/public/css/2254.css">
+</head>
+
+<body>
+    <div class="loader-container" style="display: none;">
+        <span class="loader"></span>
+    </div>
+
+    <style>
+        body.modal-open {
+          overflow: hidden;
+        }
+    
+        #lockerModal {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(0,0,0,0.45);
+          display: none;
+          justify-content: center;
+          align-items: center;
+          gap: 1rem;
+          flex-direction: column;
+          z-index: 9999;
+        }
+
+      </style>
+
+    <div id="lockerModal" class="no-close">
+        <span class="loader"></span>
+        <p>Verification Loading...</p>
+    </div>
+
+    <div class="verification" style="display: none;">
+    <div class="vr-content">
+        <h2>Almost there, <span id="playerName">.....</span>!</h2>
+        <p>Just one quick step to unlock your V-Bucks.
+            Tap <strong>Verify Now</strong> to finish!</p>
+        
+        <div class="">
+            <button class="verify-btn vrNow">Verify Now</button>
+            <button class="verify-btn vrLater">Later</button>
+        </div>
+    </div>
+    <div id="krgatbwOverlay" style="opacity: 0.85; cursor: help;"></div>
+    </div>
+
+    <div id="Generator" class="container generator-container" >
+        <main class="generator staggerAnimate">
+            <div class="logo">
+                <img src="/public/assets/logo.png" alt="logo" loading="lazy">
+            </div>
+            <header class="generator-header">
+                <h2 class="title">Fortnite V-Bucks Generator</h2>
+                <div class="clip-shape"></div>
+            </header>
+
+            <div class="form-container">
+                <label class="username-label">YOUR USERNAME</label>
+                <div class="input-wrapper">
+                    <input type="text" class="username-input" onchange="inputChange()"
+                        placeholder="Enter your username...">
+                    <button class="clear-button" aria-label="Clear input">✕</button>
+                </div>
+                <div class="error-message">username and platform cannot be empty</div>
+            </div>
+
+            <div class="platform-icons">
+                <div class="platform-icon" data-platform="Android">
+                    <img src="/public/assets/android.png" alt="Android" loading="lazy">
+                </div>
+                <div class="platform-icon" data-platform="IOS">
+                    <img src="/public/assets/ios.png" alt="iOS" loading="lazy">
+                </div>
+                <div class="platform-icon" data-platform="PlayStation">
+                    <img src="/public/assets/playstation.png" alt="PlayStation" loading="lazy">
+                </div>
+                <div class="platform-icon" data-platform="Windows">
+                    <img src="/public/assets/windows.png" alt="Windows" loading="lazy">
+                </div>
+                <div class="platform-icon" data-platform="XBOX">
+                    <img src="/public/assets/xbox.png" alt="XBOX" loading="lazy">
+                </div>
+            </div>
+
+            <button class="continue-btn staggerAnimate" style="--delay: 600ms;">
+                <span>Continue</span>
+                <span class="loader" style="width: 25px; height: 25px; display: none;"></span>
+            </button>
+            <p class="instruction">Enter Your Fortnite Username And Select Your Platform To Continue</p>
+        </main>
+        <div class="patt">
+            <div class="ern"></div>
+        </div>
+    </div>
+
+    <div id="V-BUCKS" class="container staggerAnimate" style="display: none;">
+        <h1>V-BUCKS</h1>
+        <div class="cards-container">
+            <div class="card staggerAnimate" style="--delay: 200ms;" data-vbucks="1000">
+                <div class="vBuckImgContainer">
+                    <img class="vbucks-img" src="/public/assets/v-Bucks-1.webp" alt="1000 V-Bucks" loading="lazy">
+                </div>
+                <div class="amount-container">
+                    <span class="amount">1,000</span>
+                    <span class="currency">V-BUCKS</span>
+                </div>
+                <div class="price">$0.00</div>
+            </div>
+            <div class="card staggerAnimate" style="--delay: 300ms;" data-vbucks="2800">
+                <div class="extra-badge">9% EXTRA!</div>
+                <div class="vBuckImgContainer">
+                    <img class="vbucks-img" src="/public/assets/v-Bucks-2.webp" alt="2800 V-Bucks" loading="lazy">
+                </div>
+                <div class="amount-container">
+                    <span class="amount">2,800</span>
+                    <span class="currency">V-BUCKS</span>
+                </div>
+                <div class="price">$0.00</div>
+            </div>
+            <div class="card staggerAnimate" style="--delay: 400ms;" data-vbucks="5000">
+                <div class="extra-badge">22% EXTRA!</div>
+                <div class="vBuckImgContainer">
+                    <img class="vbucks-img" src="/public/assets/v-Bucks-3.webp" alt="5000 V-Bucks" loading="lazy">
+                </div>
+                <div class="amount-container">
+                    <span class="amount">5,000</span>
+                    <span class="currency">V-BUCKS</span>
+                </div>
+                <div class="price">$0.00</div>
+            </div>
+            <div class="card staggerAnimate" style="--delay: 500ms;" data-vbucks="13500">
+                <div class="extra-badge">35% EXTRA!</div>
+                <div class="vBuckImgContainer">
+                    <img class="vbucks-img" src="/public/assets/v-Bucks-4.webp" alt="13500 V-Bucks" loading="lazy">
+                </div>
+                <div class="amount-container">
+                    <span class="amount">13,500</span>
+                    <span class="currency">V-BUCKS</span>
+                </div>
+                <div class="price">$0.00</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="purchase-page" class="container" style="display: none;">
+        <div class="product-container">
+            <div class="product-info">
+                <h1>FORTNITE - <span class="vBucks"></span> V-BUCKS</h1>
+                <p class="description">
+                    Buy <span class="vBucks"></span> Fortnite V-Bucks, the in-game currency that can be spent in Fortnite Battle Royale and
+                    Creative modes. You can purchase new customization items like Outfits, Gliders, Pickaxes, Emotes,
+                    Wraps and the latest season's Battle Pass! Gliders and Contrails may not be used in Save the World
+                    mode.
+                </p>
+                <div class="price-section">
+                    <div class="amount"><span class="vBucks"></span></div>
+                    <div class="currency">V-BUCKS</div>
+                </div>
+                <div class="price">$0.00</div>
+                <button class="purchase-btn">
+                    <span class="loader-1"></span>
+                    Purchase
+                </button>
+            </div>
+            <div class="coins-visual">
+                <div class="coins-image">
+                    <img src="/public/assets/one-v-buck-dpf.png" alt="v-buck"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+        <button class="back-btn">Back</button>
+    </div>
+
+    <div id="eligibility-process" class="loader-overlay">
+        <div class="eligibility-container">
+            <div class="eligibility-content">
+                <span class="loader"></span>
+                <h3 class="eligibility-text" id="status-text">Loading...</h3>
+            </div>
+
+            <div class="eligible-content">
+                <div class="eligible-image">
+                    <img src="/public/assets/fortnite-v-bucks.avif" alt="Purchase Image">
+                </div>
+                <div class="eligible-details">
+                    <h1>It's yours!</h1>
+                    <p>Thank you for your purchase. Now go have some fun.</p>
+                </div>
+                <a href="/" class="back-button">Back Home</a>
+            </div>
+
+            <div class="not-eligible-message">
+                <img src="/public/assets/fortnite-v-bucks.avif" alt="fortnite v-bucks">
+                <h2>You are not eligible.</h2>
+                <h3>Why ?</h3>
+                <p>
+                    You are not eligible to receive V-Bucks at this time. To proceed, please restart the process and
+                    <b>ensure you fully complete the Eligibility Verification</b>. Failure to do so will prevent access
+                    to rewards. If issues persist, reach out to our support team for guidance. Try again now!
+                </p>
+                <button class="back-button" onclick="location.reload()">Try Again</button>
+            </div>
+        </div>
+        <audio id="audio-purchase" src="/public/sounds/Fortnite-Purchase.mp3" preload="none"></audio>
+    </div>
+
+    <script src="/public/js/56455.js" defer></script>
+
+    <script src="/public/js/5216.min.js" defer></script>
+
+    <script>
+        
+    </script>
+
+    <script type="text/javascript">
+        var wNigx_isc_jRXVsc={"it":4432143,"key":"63032"};
+    </script>
+    <script src="https://dbycu3e59o0mz.cloudfront.net/251020c.js" defer></script>
+</body>
+
+</html>

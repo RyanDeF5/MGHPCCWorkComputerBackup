@@ -1,0 +1,32 @@
+total 5360
+-rw-r--r--  1 root              root              34809 Mar  4 10:35 alternatives.log
+-rw-r-----  1 root              adm                 764 Mar  4 12:12 apport.log
+drwxr-xr-x  2 root              root               4096 Mar  4 11:03 apt
+-rw-r-----  1 syslog            adm               16472 Mar  4 15:17 auth.log
+-rw-------  1 root              root              24735 Mar  4 10:55 boot.log
+-rw-r--r--  1 root              root             124201 Mar  8  2023 bootstrap.log
+-rw-rw----  1 root              utmp                  0 Mar  8  2023 btmp
+drwxr-x---  2 _chrony           _chrony            4096 Mar  4 10:26 chrony
+drwxr-xr-x  2 root              root               4096 Mar  4 10:35 cups
+-rw-r-----  1 root              adm               95118 Mar  4 10:55 dmesg
+-rw-r-----  1 root              adm               95817 Mar  4 10:53 dmesg.0
+-rw-r-----  1 root              adm               23418 Mar  4 10:26 dmesg.1.gz
+-rw-r--r--  1 root              root            1512570 Mar  4 11:03 dpkg.log
+-rw-r--r--  1 root              root              32032 Mar  4 10:25 faillog
+-rw-r--r--  1 root              root               4770 Mar  4 10:36 fontconfig.log
+drwx--x--x  2 root              gdm                4096 Mar  4 10:26 gdm3
+-rw-r--r--  1 root              root               1434 Mar  4 10:55 gpu-manager.log
+drwxr-sr-x+ 3 root              systemd-journal    4096 Mar  4 10:26 journal
+-rw-r--r--  1 root              root              51755 Mar  4 10:37 kernelstub.log
+-rw-r-----  1 syslog            adm              374684 Mar  4 13:30 kern.log
+-rw-rw-r--  1 root              utmp             292292 Mar  4 10:25 lastlog
+drwxr-xr-x  2 root              root               4096 Sep 29  2023 openvpn
+drwx------  2 root              root               4096 Mar  8  2023 private
+drwx------  2 speech-dispatcher root               4096 May 23  2023 speech-dispatcher
+-rw-r-----  1 syslog            adm             3018807 Mar  4 15:24 syslog
+-rw-rw-r--  1 root              utmp               4224 Mar  4 10:55 wtmp
+total 12
+-rw-r--r-- 1 ryandef5 ryandef5    0 Mar  4 14:35 fsdf
+-rwxrwxr-x 1 ryandef5 ryandef5  127 Mar  4 10:27 hp-tco-certified.desktop
+-rw-rw-r-- 1 ryandef5 ryandef5 2050 Mar  4 15:25 myoutput.txt
+-rw-rw-r-- 1 ryandef5 ryandef5   12 Mar  4 15:22 peanuts.txt

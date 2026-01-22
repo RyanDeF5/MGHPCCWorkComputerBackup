@@ -1,0 +1,15 @@
+#Notes for MGHCCP 
+
+#Notes on Netbox & Nmap
+
+- Add all devices to netBox
+- ip ping scan for missing devices 
+
+
+#Password to internal network 
+- g0Gr33n!
+
+#Netbox Site Login 
+- https://netbox.ic.mghpcc.org
+
+
